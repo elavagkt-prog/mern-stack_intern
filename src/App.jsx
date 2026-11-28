@@ -4,6 +4,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom'
 
 import Navbar from './components/Navbar'
 import Sidebar from './components/Sidebar'
+import Items from './pages/Items'
 
 import Dashboard from './pages/Dashboard'
 import ReportItem from './pages/ReportItem'
@@ -26,6 +27,7 @@ const App = () => {
             <Route path="/lost" element={<LostItems />} />
             <Route path="/found" element={<FoundItems />} />
             <Route path="/reports" element={<MyReports />} />
+            <Route path="/items" element={<Items />} />
           </Routes>
         </div>
       </div>

@@ -14,6 +14,7 @@ const Sidebar = () => {
         <li><Link to="/lost">Lost Items</Link></li>
         <li><Link to="/found">Found Items</Link></li>
         <li><Link to="/reports">My Reports</Link></li>
+        <li><Link to="/items">All Items</Link></li>
       </ul>
 
     </div>
